@@ -591,6 +591,9 @@ img {
 
   .hero__img {
     justify-self: flex-end;
+    border-radius: 50%;           
+    object-fit: cover;       
+    display: block;
   }
 }
 
